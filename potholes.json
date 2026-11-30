@@ -1,5 +1,47 @@
 [
   {
+    "service_request": "2026-1340102",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-11-29T17:32:25.000",
+    "date_modified": "2026-11-29T17:32:27.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "6000 Bullard Ave",
+    "address_councildis": "E",
+    "status": "Pending",
+    "rowid": "1340102",
+    "final_x": "3714876.25311",
+    "final_y": "563881.658913",
+    "longitude": "-89.96145788051203",
+    "latitude": "30.043422170201325",
+    "geocoded_column": {
+      "latitude": "30.043422170201325",
+      "longitude": "-89.96145788051203"
+    }
+  },
+  {
+    "service_request": "2026-1340036",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-11-29T00:30:31.000",
+    "date_modified": "2026-11-29T00:30:34.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "6320 Pontchartrain Blvd",
+    "address_councildis": "A",
+    "status": "Pending",
+    "rowid": "1340036",
+    "final_x": "3666148.44897",
+    "final_y": "549763.467348",
+    "longitude": "-90.11593313869007",
+    "latitude": "30.00611625814543",
+    "geocoded_column": {
+      "latitude": "30.00611625814543",
+      "longitude": "-90.11593313869007"
+    }
+  },
+  {
     "service_request": "2026-1339933",
     "request_type": "Roads and Streets",
     "request_reason": "Pothole",
@@ -21350,49 +21392,6 @@
     "geocoded_column": {
       "latitude": "29.961746986319543",
       "longitude": "-90.03553734313884"
-    }
-  },
-  {
-    "service_request": "2026-1293781",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-06-24T12:37:53.000",
-    "date_modified": "2026-06-25T08:01:22.000",
-    "request_status": "Pending",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "2930 Wall Blvd",
-    "address_councildis": "C",
-    "status": "Pending",
-    "rowid": "1293781",
-    "final_x": "3694915.68854",
-    "final_y": "523983.589948",
-    "longitude": "-90.02598012719571",
-    "latitude": "29.934359014972404",
-    "geocoded_column": {
-      "latitude": "29.934359014972404",
-      "longitude": "-90.02598012719571"
-    }
-  },
-  {
-    "service_request": "2026-1293751",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-06-24T11:50:05.000",
-    "date_modified": "2026-08-17T09:52:42.000",
-    "case_close_date": "2026-08-17T04:52:41.000",
-    "request_status": "Closed",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "1709 Robert St",
-    "address_councildis": "B",
-    "status": "Resolved",
-    "rowid": "1293751",
-    "final_x": "3668804.29556",
-    "final_y": "521871.44889",
-    "longitude": "-90.1084845852923",
-    "latitude": "29.92934465686282",
-    "geocoded_column": {
-      "latitude": "29.92934465686282",
-      "longitude": "-90.1084845852923"
     }
   }
 ]
