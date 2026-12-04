@@ -1,5 +1,110 @@
 [
   {
+    "service_request": "2026-1341596",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-03T19:40:35.000",
+    "date_modified": "2026-12-03T19:40:38.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "1900 New Orleans St",
+    "address_councildis": "D",
+    "status": "Pending",
+    "rowid": "1341596",
+    "final_x": "3682130.33314",
+    "final_y": "539056.990346",
+    "longitude": "-90.06581669521988",
+    "latitude": "29.97620066281562",
+    "geocoded_column": {
+      "latitude": "29.97620066281562",
+      "longitude": "-90.06581669521988"
+    }
+  },
+  {
+    "service_request": "2026-1341581",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-03T17:23:34.000",
+    "date_modified": "2026-12-03T17:23:37.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "2015 Leonidas St",
+    "address_councildis": "A",
+    "status": "Pending",
+    "rowid": "1341581",
+    "final_x": "3662696.54944",
+    "final_y": "531751.019459",
+    "longitude": "-90.12743746322398",
+    "latitude": "29.95668843403925",
+    "geocoded_column": {
+      "latitude": "29.95668843403925",
+      "longitude": "-90.12743746322398"
+    }
+  },
+  {
+    "service_request": "2026-1341456",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-03T12:08:41.000",
+    "date_modified": "2026-12-03T12:09:14.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "8800 BLK Curran Rd",
+    "address_councildis": "E",
+    "status": "Pending",
+    "rowid": "1341456",
+    "final_x": "3704864.91012",
+    "final_y": "562932.906074",
+    "longitude": "-89.99313279089561",
+    "latitude": "30.04113925045887",
+    "geocoded_column": {
+      "latitude": "30.04113925045887",
+      "longitude": "-89.99313279089561"
+    }
+  },
+  {
+    "service_request": "2026-1341424",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-03T11:14:18.000",
+    "date_modified": "2026-12-03T11:14:20.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "1602 S Carrollton Ave",
+    "address_councildis": "A",
+    "status": "Pending",
+    "rowid": "1341424",
+    "final_x": "3662941.54567",
+    "final_y": "529480.309569",
+    "longitude": "-90.12673934388172",
+    "latitude": "29.95043762374483",
+    "geocoded_column": {
+      "latitude": "29.95043762374483",
+      "longitude": "-90.12673934388172"
+    }
+  },
+  {
+    "service_request": "2026-1341234",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-02T16:58:54.000",
+    "date_modified": "2026-12-03T10:26:50.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "3745 Gentilly Blvd, New Orleans, Louisiana, 70122",
+    "address_councildis": "D",
+    "status": "Pending",
+    "rowid": "1341234",
+    "final_x": "3687417.15817",
+    "final_y": "549012.283347",
+    "longitude": "-90.04876690020572",
+    "latitude": "30.00341229224109",
+    "geocoded_column": {
+      "latitude": "30.00341229224109",
+      "longitude": "-90.04876690020572"
+    }
+  },
+  {
     "service_request": "2026-1341207",
     "request_type": "Roads and Streets",
     "request_reason": "Pothole",
@@ -15333,28 +15438,6 @@
     }
   },
   {
-    "service_request": "2026-1308000",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-08-09T12:48:35.000",
-    "date_modified": "2026-09-21T10:27:33.000",
-    "case_close_date": "2026-09-21T05:27:24.000",
-    "request_status": "Closed",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "6000 Magazine St",
-    "address_councildis": "A",
-    "status": "Resolved",
-    "rowid": "1308000",
-    "final_x": "3664635.45165",
-    "final_y": "519199.846135",
-    "longitude": "-90.12173407931249",
-    "latitude": "29.92212046427037",
-    "geocoded_column": {
-      "latitude": "29.92212046427037",
-      "longitude": "-90.12173407931249"
-    }
-  },
-  {
     "service_request": "2026-1307999",
     "request_type": "Roads and Streets",
     "request_reason": "Pothole",
@@ -15388,6 +15471,28 @@
     "address_councildis": "A",
     "status": "Duplicate Request",
     "rowid": "1307998",
+    "final_x": "3664635.45165",
+    "final_y": "519199.846135",
+    "longitude": "-90.12173407931249",
+    "latitude": "29.92212046427037",
+    "geocoded_column": {
+      "latitude": "29.92212046427037",
+      "longitude": "-90.12173407931249"
+    }
+  },
+  {
+    "service_request": "2026-1308000",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-08-09T12:48:35.000",
+    "date_modified": "2026-09-21T10:27:33.000",
+    "case_close_date": "2026-09-21T05:27:24.000",
+    "request_status": "Closed",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "6000 Magazine St",
+    "address_councildis": "A",
+    "status": "Resolved",
+    "rowid": "1308000",
     "final_x": "3664635.45165",
     "final_y": "519199.846135",
     "longitude": "-90.12173407931249",
@@ -21275,113 +21380,6 @@
     "geocoded_column": {
       "latitude": "29.95184682617337",
       "longitude": "-90.12523215264527"
-    }
-  },
-  {
-    "service_request": "2026-1294835",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-06-28T05:49:18.000",
-    "date_modified": "2026-06-28T05:49:20.000",
-    "request_status": "Pending",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "3026 George Nick Connor Dr",
-    "address_councildis": "D",
-    "status": "Pending",
-    "rowid": "1294835",
-    "final_x": "3680927.83144",
-    "final_y": "543599.279886",
-    "longitude": "-90.06945631145621",
-    "latitude": "29.98872689358216",
-    "geocoded_column": {
-      "latitude": "29.98872689358216",
-      "longitude": "-90.06945631145621"
-    }
-  },
-  {
-    "service_request": "2026-1294836",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-06-28T05:49:18.000",
-    "date_modified": "2026-06-28T05:49:20.000",
-    "request_status": "Pending",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "3026 George Nick Connor Dr",
-    "address_councildis": "D",
-    "status": "Pending",
-    "rowid": "1294836",
-    "final_x": "3680927.83144",
-    "final_y": "543599.279886",
-    "longitude": "-90.06945631145621",
-    "latitude": "29.98872689358216",
-    "geocoded_column": {
-      "latitude": "29.98872689358216",
-      "longitude": "-90.06945631145621"
-    }
-  },
-  {
-    "service_request": "2026-1294825",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-06-27T21:08:07.000",
-    "date_modified": "2026-07-01T08:15:58.000",
-    "request_status": "Pending",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "624 Eliza St",
-    "address_councildis": "C",
-    "status": "Pending",
-    "rowid": "1294825",
-    "final_x": "3687391.50902",
-    "final_y": "530004.746305",
-    "longitude": "-90.04952071139539",
-    "latitude": "29.951149059843004",
-    "geocoded_column": {
-      "latitude": "29.951149059843004",
-      "longitude": "-90.04952071139539"
-    }
-  },
-  {
-    "service_request": "2026-1294787",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-06-27T15:54:00.000",
-    "date_modified": "2026-07-10T13:58:38.000",
-    "case_close_date": "2026-07-10T08:58:37.000",
-    "request_status": "Closed",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "6013 Benjamin St",
-    "address_councildis": "A",
-    "status": "Referred to External Agency",
-    "rowid": "1294787",
-    "final_x": "3665399.81447",
-    "final_y": "522260.31225",
-    "longitude": "-90.11921893129063",
-    "latitude": "29.93051353602203",
-    "geocoded_column": {
-      "latitude": "29.93051353602203",
-      "longitude": "-90.11921893129063"
-    }
-  },
-  {
-    "service_request": "2026-1294767",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-06-27T13:52:03.000",
-    "date_modified": "2026-08-06T08:11:57.000",
-    "case_close_date": "2026-08-06T03:11:55.000",
-    "request_status": "Closed",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "2354 St Thomas St",
-    "address_councildis": "B",
-    "status": "Resolved",
-    "rowid": "1294767",
-    "final_x": "3679307.83592",
-    "final_y": "520085.819768",
-    "longitude": "-90.07538876020607",
-    "latitude": "29.924121853633796",
-    "geocoded_column": {
-      "latitude": "29.924121853633796",
-      "longitude": "-90.07538876020607"
     }
   }
 ]
