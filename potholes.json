@@ -1,5 +1,47 @@
 [
   {
+    "service_request": "2026-1341887",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-05T07:38:24.000",
+    "date_modified": "2026-12-05T07:38:28.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "4241 Reynes St",
+    "address_councildis": "E",
+    "status": "Pending",
+    "rowid": "1341887",
+    "final_x": "3699449.42576",
+    "final_y": "552288.083478",
+    "longitude": "-90.01063585888988",
+    "latitude": "30.01204312575074",
+    "geocoded_column": {
+      "latitude": "30.01204312575074",
+      "longitude": "-90.01063585888988"
+    }
+  },
+  {
+    "service_request": "2026-1341886",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-05T07:33:04.000",
+    "date_modified": "2026-12-05T07:33:06.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "12990 N Lake Carmel Dr",
+    "address_councildis": "E",
+    "status": "Pending",
+    "rowid": "1341886",
+    "final_x": "3716566.7148",
+    "final_y": "568639.318821",
+    "longitude": "-89.95593461982885",
+    "latitude": "30.05644802700541",
+    "geocoded_column": {
+      "latitude": "30.05644802700541",
+      "longitude": "-89.95593461982885"
+    }
+  },
+  {
     "service_request": "2026-1341861",
     "request_type": "Roads and Streets",
     "request_reason": "Pothole",
@@ -15543,6 +15585,28 @@
     }
   },
   {
+    "service_request": "2026-1308000",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-08-09T12:48:35.000",
+    "date_modified": "2026-09-21T10:27:33.000",
+    "case_close_date": "2026-09-21T05:27:24.000",
+    "request_status": "Closed",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "6000 Magazine St",
+    "address_councildis": "A",
+    "status": "Resolved",
+    "rowid": "1308000",
+    "final_x": "3664635.45165",
+    "final_y": "519199.846135",
+    "longitude": "-90.12173407931249",
+    "latitude": "29.92212046427037",
+    "geocoded_column": {
+      "latitude": "29.92212046427037",
+      "longitude": "-90.12173407931249"
+    }
+  },
+  {
     "service_request": "2026-1307999",
     "request_type": "Roads and Streets",
     "request_reason": "Pothole",
@@ -15576,28 +15640,6 @@
     "address_councildis": "A",
     "status": "Duplicate Request",
     "rowid": "1307998",
-    "final_x": "3664635.45165",
-    "final_y": "519199.846135",
-    "longitude": "-90.12173407931249",
-    "latitude": "29.92212046427037",
-    "geocoded_column": {
-      "latitude": "29.92212046427037",
-      "longitude": "-90.12173407931249"
-    }
-  },
-  {
-    "service_request": "2026-1308000",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-08-09T12:48:35.000",
-    "date_modified": "2026-09-21T10:27:33.000",
-    "case_close_date": "2026-09-21T05:27:24.000",
-    "request_status": "Closed",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "6000 Magazine St",
-    "address_councildis": "A",
-    "status": "Resolved",
-    "rowid": "1308000",
     "final_x": "3664635.45165",
     "final_y": "519199.846135",
     "longitude": "-90.12173407931249",
@@ -21333,49 +21375,6 @@
     "geocoded_column": {
       "latitude": "29.949536388013332",
       "longitude": "-90.07640497564189"
-    }
-  },
-  {
-    "service_request": "2026-1295049",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-06-29T10:58:55.000",
-    "date_modified": "2026-06-30T13:19:49.000",
-    "request_status": "Pending",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "2685 Clover St",
-    "address_councildis": "D",
-    "status": "Pending",
-    "rowid": "1295049",
-    "final_x": "3687798.32009",
-    "final_y": "546778.087505",
-    "longitude": "-90.04764194935633",
-    "latitude": "29.99725730844006",
-    "geocoded_column": {
-      "latitude": "29.99725730844006",
-      "longitude": "-90.04764194935633"
-    }
-  },
-  {
-    "service_request": "2026-1295047",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-06-29T10:58:40.000",
-    "date_modified": "2026-07-08T11:00:46.000",
-    "case_close_date": "2026-07-08T06:00:44.000",
-    "request_status": "Closed",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "141 Chartres St",
-    "address_councildis": "C",
-    "status": "Resolved",
-    "rowid": "1295047",
-    "final_x": "3681688.99509",
-    "final_y": "530786.421506",
-    "longitude": "-90.06749913305242",
-    "latitude": "29.953472850818386",
-    "geocoded_column": {
-      "latitude": "29.953472850818386",
-      "longitude": "-90.06749913305242"
     }
   }
 ]
