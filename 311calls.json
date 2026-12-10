@@ -19679,27 +19679,6 @@
     }
   },
   {
-    "service_request": "2026-1342234",
-    "request_type": "Abandoned Vehicles",
-    "request_reason": "Abandoned/Junk Vehicles",
-    "date_created": "2026-12-07T12:36:41.000",
-    "date_modified": "2026-12-08T08:57:56.000",
-    "request_status": "Pending",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "5161 Marigny St",
-    "address_councildis": "D",
-    "status": "Inspected",
-    "rowid": "1342234",
-    "final_x": "3684384.02818",
-    "final_y": "551792.27695",
-    "longitude": "-90.05825128795085",
-    "latitude": "30.011149415578767",
-    "geocoded_column": {
-      "latitude": "30.011149415578767",
-      "longitude": "-90.05825128795085"
-    }
-  },
-  {
     "service_request": "2026-1342235",
     "request_type": "Tree Service",
     "request_reason": "Street or Sidewalk Blocked",
@@ -19719,6 +19698,27 @@
     "geocoded_column": {
       "latitude": "29.971975716578644",
       "longitude": "-90.10318118670733"
+    }
+  },
+  {
+    "service_request": "2026-1342234",
+    "request_type": "Abandoned Vehicles",
+    "request_reason": "Abandoned/Junk Vehicles",
+    "date_created": "2026-12-07T12:36:41.000",
+    "date_modified": "2026-12-08T08:57:56.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "5161 Marigny St",
+    "address_councildis": "D",
+    "status": "Inspected",
+    "rowid": "1342234",
+    "final_x": "3684384.02818",
+    "final_y": "551792.27695",
+    "longitude": "-90.05825128795085",
+    "latitude": "30.011149415578767",
+    "geocoded_column": {
+      "latitude": "30.011149415578767",
+      "longitude": "-90.05825128795085"
     }
   },
   {
