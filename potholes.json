@@ -1,5 +1,90 @@
 [
   {
+    "service_request": "2026-1343012",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-09T12:55:55.000",
+    "date_modified": "2026-12-09T12:55:56.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "900 BLK Foucher St",
+    "address_councildis": "B",
+    "status": "Pending",
+    "rowid": "1343012",
+    "final_x": "3674346.72115",
+    "final_y": "518772.250629",
+    "longitude": "-90.09109422694782",
+    "latitude": "29.9206587886331",
+    "geocoded_column": {
+      "latitude": "29.9206587886331",
+      "longitude": "-90.09109422694782"
+    }
+  },
+  {
+    "service_request": "2026-1342969",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-09T11:31:00.000",
+    "date_modified": "2026-12-09T11:31:02.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "6900 BLK E Hermes St",
+    "address_councildis": "D",
+    "status": "Pending",
+    "contractor": "Waste Pro",
+    "rowid": "1342969",
+    "final_x": "3697419.36562",
+    "final_y": "557040.432295",
+    "longitude": "-90.0168771520501",
+    "latitude": "30.02517456445029",
+    "geocoded_column": {
+      "latitude": "30.02517456445029",
+      "longitude": "-90.0168771520501"
+    }
+  },
+  {
+    "service_request": "2026-1342885",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-09T08:07:43.000",
+    "date_modified": "2026-12-09T08:07:46.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "823 Soniat St",
+    "address_councildis": "B",
+    "status": "Pending",
+    "rowid": "1342885",
+    "final_x": "3668397.66126",
+    "final_y": "518414.087478",
+    "longitude": "-90.10988479254671",
+    "latitude": "29.919849954334182",
+    "geocoded_column": {
+      "latitude": "29.919849954334182",
+      "longitude": "-90.10988479254671"
+    }
+  },
+  {
+    "service_request": "2026-1342869",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-09T02:12:05.000",
+    "date_modified": "2026-12-09T02:12:08.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "7111 Memphis St",
+    "address_councildis": "A",
+    "status": "Pending",
+    "rowid": "1342869",
+    "final_x": "3669916.80193",
+    "final_y": "554343.384856",
+    "longitude": "-90.1038727152871",
+    "latitude": "30.018598790521803",
+    "geocoded_column": {
+      "latitude": "30.018598790521803",
+      "longitude": "-90.1038727152871"
+    }
+  },
+  {
     "service_request": "2026-1342850",
     "request_type": "Roads and Streets",
     "request_reason": "Pothole",
@@ -21296,93 +21381,6 @@
     "geocoded_column": {
       "latitude": "29.957709498503938",
       "longitude": "-90.01941590777419"
-    }
-  },
-  {
-    "service_request": "2026-1295984",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-07-01T10:47:49.000",
-    "date_modified": "2026-07-15T14:12:44.000",
-    "case_close_date": "2026-07-15T09:12:43.000",
-    "request_status": "Closed",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "7840 W Laverne St",
-    "address_councildis": "D",
-    "status": "Resolved",
-    "rowid": "1295984",
-    "final_x": "3694894.87107",
-    "final_y": "559305.316701",
-    "longitude": "-90.02477239783295",
-    "latitude": "30.031481642831135",
-    "geocoded_column": {
-      "latitude": "30.031481642831135",
-      "longitude": "-90.02477239783295"
-    }
-  },
-  {
-    "service_request": "2026-1295861",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-07-01T07:48:06.000",
-    "date_modified": "2026-07-02T08:09:33.000",
-    "request_status": "Pending",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "615 Marengo St",
-    "address_councildis": "B",
-    "status": "Pending",
-    "rowid": "1295861",
-    "final_x": "3672316.57364",
-    "final_y": "518007.274358",
-    "longitude": "-90.09752852061996",
-    "latitude": "29.918615710087977",
-    "geocoded_column": {
-      "latitude": "29.918615710087977",
-      "longitude": "-90.09752852061996"
-    }
-  },
-  {
-    "service_request": "2026-1295824",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-06-30T20:38:30.000",
-    "date_modified": "2026-07-02T09:52:20.000",
-    "case_close_date": "2026-07-02T04:52:17.000",
-    "request_status": "Closed",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "400 Thayer St",
-    "address_councildis": "C",
-    "status": "Referred to External Agency",
-    "rowid": "1295824",
-    "final_x": "3689599.41718",
-    "final_y": "530227.087937",
-    "longitude": "-90.04254134980957",
-    "latitude": "29.95169221790067",
-    "geocoded_column": {
-      "latitude": "29.95169221790067",
-      "longitude": "-90.04254134980957"
-    }
-  },
-  {
-    "service_request": "2026-1295747",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-06-30T16:18:43.000",
-    "date_modified": "2026-07-30T13:42:01.000",
-    "case_close_date": "2026-07-30T08:41:58.000",
-    "request_status": "Closed",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "PACE BLVD & PTOLEMY ST",
-    "address_councildis": "C",
-    "status": "Resolved",
-    "rowid": "1295747",
-    "final_x": "3694377.8",
-    "final_y": "525762.08",
-    "longitude": "-90.0276142374994",
-    "latitude": "29.93926611649849",
-    "geocoded_column": {
-      "latitude": "29.93926611649849",
-      "longitude": "-90.0276142374994"
     }
   }
 ]
