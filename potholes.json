@@ -1,5 +1,47 @@
 [
   {
+    "service_request": "2026-1343788",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-12T16:49:07.000",
+    "date_modified": "2026-12-12T16:49:10.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "139 N Rendon St",
+    "address_councildis": "B",
+    "status": "Pending",
+    "rowid": "1343788",
+    "final_x": "3673783.64212",
+    "final_y": "536782.641992",
+    "longitude": "-90.09225585342722",
+    "latitude": "29.970198213561964",
+    "geocoded_column": {
+      "latitude": "29.970198213561964",
+      "longitude": "-90.09225585342722"
+    }
+  },
+  {
+    "service_request": "2026-1343754",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-12T10:51:53.000",
+    "date_modified": "2026-12-12T10:51:55.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "2814 Second St",
+    "address_councildis": "B",
+    "status": "Pending",
+    "rowid": "1343754",
+    "final_x": "3674250.9906",
+    "final_y": "526678.537406",
+    "longitude": "-90.09112585062782",
+    "latitude": "29.942401367853098",
+    "geocoded_column": {
+      "latitude": "29.942401367853098",
+      "longitude": "-90.09112585062782"
+    }
+  },
+  {
     "service_request": "2026-1343728",
     "request_type": "Roads and Streets",
     "request_reason": "Pothole",
@@ -21336,49 +21378,6 @@
     "geocoded_column": {
       "latitude": "29.964857631828338",
       "longitude": "-90.07071984529905"
-    }
-  },
-  {
-    "service_request": "2026-1296764",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-07-05T09:38:38.000",
-    "date_modified": "2026-07-08T10:57:01.000",
-    "case_close_date": "2026-07-08T05:57:00.000",
-    "request_status": "Closed",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "1511 St Ann St",
-    "address_councildis": "C",
-    "status": "Referred to External Agency",
-    "rowid": "1296764",
-    "final_x": "3680461.75637",
-    "final_y": "534562.861637",
-    "longitude": "-90.0712428892218",
-    "latitude": "29.96389400094111",
-    "geocoded_column": {
-      "latitude": "29.96389400094111",
-      "longitude": "-90.0712428892218"
-    }
-  },
-  {
-    "service_request": "2026-1296757",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-07-05T08:43:07.000",
-    "date_modified": "2026-07-05T08:43:09.000",
-    "request_status": "Pending",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "1129 Bourbon St",
-    "address_councildis": "C",
-    "status": "Pending",
-    "rowid": "1296757",
-    "final_x": "3683284.77852",
-    "final_y": "534055.203973",
-    "longitude": "-90.06234584490808",
-    "latitude": "29.96241231611132",
-    "geocoded_column": {
-      "latitude": "29.96241231611132",
-      "longitude": "-90.06234584490808"
     }
   }
 ]
