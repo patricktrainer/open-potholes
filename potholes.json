@@ -1,5 +1,47 @@
 [
   {
+    "service_request": "2026-1343873",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-13T22:07:11.000",
+    "date_modified": "2026-12-13T22:07:13.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "925 Piety St",
+    "address_councildis": "C",
+    "status": "Pending",
+    "rowid": "1343873",
+    "final_x": "3689716.45097",
+    "final_y": "535193.161158",
+    "longitude": "-90.04199509906358",
+    "latitude": "29.965343569419666",
+    "geocoded_column": {
+      "latitude": "29.965343569419666",
+      "longitude": "-90.04199509906358"
+    }
+  },
+  {
+    "service_request": "2026-1343852",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-13T14:26:19.000",
+    "date_modified": "2026-12-13T14:26:21.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "2400 BLK Carnot St",
+    "address_councildis": "D",
+    "status": "Pending",
+    "rowid": "1343852",
+    "final_x": "3686088.40305",
+    "final_y": "550235.536128",
+    "longitude": "-90.05292145411194",
+    "latitude": "30.006816685800345",
+    "geocoded_column": {
+      "latitude": "30.006816685800345",
+      "longitude": "-90.05292145411194"
+    }
+  },
+  {
     "service_request": "2026-1343788",
     "request_type": "Roads and Streets",
     "request_reason": "Pothole",
@@ -16301,28 +16343,6 @@
     }
   },
   {
-    "service_request": "2026-1308000",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-08-09T12:48:35.000",
-    "date_modified": "2026-09-21T10:27:33.000",
-    "case_close_date": "2026-09-21T05:27:24.000",
-    "request_status": "Closed",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "6000 Magazine St",
-    "address_councildis": "A",
-    "status": "Resolved",
-    "rowid": "1308000",
-    "final_x": "3664635.45165",
-    "final_y": "519199.846135",
-    "longitude": "-90.12173407931249",
-    "latitude": "29.92212046427037",
-    "geocoded_column": {
-      "latitude": "29.92212046427037",
-      "longitude": "-90.12173407931249"
-    }
-  },
-  {
     "service_request": "2026-1307999",
     "request_type": "Roads and Streets",
     "request_reason": "Pothole",
@@ -16356,6 +16376,28 @@
     "address_councildis": "A",
     "status": "Duplicate Request",
     "rowid": "1307998",
+    "final_x": "3664635.45165",
+    "final_y": "519199.846135",
+    "longitude": "-90.12173407931249",
+    "latitude": "29.92212046427037",
+    "geocoded_column": {
+      "latitude": "29.92212046427037",
+      "longitude": "-90.12173407931249"
+    }
+  },
+  {
+    "service_request": "2026-1308000",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-08-09T12:48:35.000",
+    "date_modified": "2026-09-21T10:27:33.000",
+    "case_close_date": "2026-09-21T05:27:24.000",
+    "request_status": "Closed",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "6000 Magazine St",
+    "address_councildis": "A",
+    "status": "Resolved",
+    "rowid": "1308000",
     "final_x": "3664635.45165",
     "final_y": "519199.846135",
     "longitude": "-90.12173407931249",
@@ -21334,50 +21376,6 @@
     "geocoded_column": {
       "latitude": "29.948886924343334",
       "longitude": "-90.04778918932791"
-    }
-  },
-  {
-    "service_request": "2026-1297029",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-07-06T11:13:13.000",
-    "date_modified": "2026-07-07T08:44:37.000",
-    "case_close_date": "2026-07-07T03:44:35.000",
-    "request_status": "Closed",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "1360 Rapides Dr",
-    "address_councildis": "D",
-    "status": "Referred to External Agency",
-    "rowid": "1297029",
-    "final_x": "3677526.61205",
-    "final_y": "552605.162838",
-    "longitude": "-90.07988853799748",
-    "latitude": "30.013592599035732",
-    "geocoded_column": {
-      "latitude": "30.013592599035732",
-      "longitude": "-90.07988853799748"
-    }
-  },
-  {
-    "service_request": "2026-1296938",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-07-06T09:13:43.000",
-    "date_modified": "2026-07-08T11:03:59.000",
-    "case_close_date": "2026-07-08T06:03:56.000",
-    "request_status": "Closed",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "1523 Dumaine St",
-    "address_councildis": "C",
-    "status": "Referred to External Agency",
-    "rowid": "1296938",
-    "final_x": "3680623.50511",
-    "final_y": "534915.098374",
-    "longitude": "-90.07071984529905",
-    "latitude": "29.964857631828338",
-    "geocoded_column": {
-      "latitude": "29.964857631828338",
-      "longitude": "-90.07071984529905"
     }
   }
 ]
