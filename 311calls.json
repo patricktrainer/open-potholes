@@ -17265,27 +17265,6 @@
     }
   },
   {
-    "service_request": "2026-1344053",
-    "request_type": "Street and Traffic Signs",
-    "request_reason": "Additional Signage Request",
-    "date_created": "2026-12-14T12:05:51.000",
-    "date_modified": "2026-12-14T12:05:53.000",
-    "request_status": "Pending",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "S DUPRE ST & CANAL ST",
-    "address_councildis": "B",
-    "status": "Pending",
-    "rowid": "1344053",
-    "final_x": "3674649.4",
-    "final_y": "535704.38",
-    "longitude": "-90.08955865834956",
-    "latitude": "29.967207545722687",
-    "geocoded_column": {
-      "latitude": "29.967207545722687",
-      "longitude": "-90.08955865834956"
-    }
-  },
-  {
     "service_request": "2026-1344052",
     "request_type": "Trash/Recycling",
     "request_reason": "Order Second Trash Cart",
@@ -17307,6 +17286,27 @@
     "geocoded_column": {
       "latitude": "30.04462328833826",
       "longitude": "-89.9271824530691"
+    }
+  },
+  {
+    "service_request": "2026-1344053",
+    "request_type": "Street and Traffic Signs",
+    "request_reason": "Additional Signage Request",
+    "date_created": "2026-12-14T12:05:51.000",
+    "date_modified": "2026-12-14T12:05:53.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "S DUPRE ST & CANAL ST",
+    "address_councildis": "B",
+    "status": "Pending",
+    "rowid": "1344053",
+    "final_x": "3674649.4",
+    "final_y": "535704.38",
+    "longitude": "-90.08955865834956",
+    "latitude": "29.967207545722687",
+    "geocoded_column": {
+      "latitude": "29.967207545722687",
+      "longitude": "-90.08955865834956"
     }
   },
   {
