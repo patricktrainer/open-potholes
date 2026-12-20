@@ -1,5 +1,68 @@
 [
   {
+    "service_request": "2026-1345414",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-19T19:57:49.000",
+    "date_modified": "2026-12-19T19:57:51.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "3613 Franklin Ave",
+    "address_councildis": "D",
+    "status": "Pending",
+    "rowid": "1345414",
+    "final_x": "3687217.82902",
+    "final_y": "546159.455888",
+    "longitude": "-90.04949758983855",
+    "latitude": "29.995574191156567",
+    "geocoded_column": {
+      "latitude": "29.995574191156567",
+      "longitude": "-90.04949758983855"
+    }
+  },
+  {
+    "service_request": "2026-1345407",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-19T16:06:43.000",
+    "date_modified": "2026-12-19T16:06:44.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "100 BLK N Hennessey St",
+    "address_councildis": "A",
+    "status": "Pending",
+    "rowid": "1345407",
+    "final_x": "3670436.40253",
+    "final_y": "539144.520252",
+    "longitude": "-90.10274670840082",
+    "latitude": "29.97679184569495",
+    "geocoded_column": {
+      "latitude": "29.97679184569495",
+      "longitude": "-90.10274670840082"
+    }
+  },
+  {
+    "service_request": "2026-1345368",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-19T10:52:01.000",
+    "date_modified": "2026-12-19T10:52:04.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "3226 Delachaise St",
+    "address_councildis": "B",
+    "status": "Pending",
+    "rowid": "1345368",
+    "final_x": "3671553.43047",
+    "final_y": "526947.282366",
+    "longitude": "-90.09963354066706",
+    "latitude": "29.94322046533651",
+    "geocoded_column": {
+      "latitude": "29.94322046533651",
+      "longitude": "-90.09963354066706"
+    }
+  },
+  {
     "service_request": "2026-1345288",
     "request_type": "Roads and Streets",
     "request_reason": "Pothole",
@@ -21290,70 +21353,6 @@
     "geocoded_column": {
       "latitude": "29.964576777498813",
       "longitude": "-90.00933495056893"
-    }
-  },
-  {
-    "service_request": "2026-1299901",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-07-14T14:02:04.000",
-    "date_modified": "2026-07-15T08:27:06.000",
-    "request_status": "Pending",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "5828 Magnolia St",
-    "address_councildis": "A",
-    "status": "Pending",
-    "rowid": "1299901",
-    "final_x": "3666802.00109",
-    "final_y": "524902.680572",
-    "longitude": "-90.11470370800596",
-    "latitude": "29.93773827860767",
-    "geocoded_column": {
-      "latitude": "29.93773827860767",
-      "longitude": "-90.11470370800596"
-    }
-  },
-  {
-    "service_request": "2026-1299888",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-07-14T13:34:29.000",
-    "date_modified": "2026-07-15T13:33:01.000",
-    "case_close_date": "2026-07-15T08:32:59.000",
-    "request_status": "Closed",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "2139 Spain St",
-    "address_councildis": "D",
-    "status": "Resolved",
-    "rowid": "1299888",
-    "final_x": "3685861.119",
-    "final_y": "540398.210699",
-    "longitude": "-90.05398650107868",
-    "latitude": "29.979774542833006",
-    "geocoded_column": {
-      "latitude": "29.979774542833006",
-      "longitude": "-90.05398650107868"
-    }
-  },
-  {
-    "service_request": "2026-1299886",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-07-14T13:32:48.000",
-    "date_modified": "2026-07-15T08:31:27.000",
-    "request_status": "Pending",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "1119 Alvar St",
-    "address_councildis": "C",
-    "status": "Pending",
-    "rowid": "1299886",
-    "final_x": "3691588.63184",
-    "final_y": "535598.72583",
-    "longitude": "-90.03606836507491",
-    "latitude": "29.966400581619677",
-    "geocoded_column": {
-      "latitude": "29.966400581619677",
-      "longitude": "-90.03606836507491"
     }
   }
 ]
