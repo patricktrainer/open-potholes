@@ -19466,30 +19466,6 @@
     }
   },
   {
-    "service_request": "2026-1344909",
-    "request_type": "Trash/Recycling",
-    "request_reason": "Request a Large Item Pick Up",
-    "date_created": "2026-12-17T10:06:18.000",
-    "date_modified": "2026-12-18T13:39:38.000",
-    "case_close_date": "2026-12-18T07:39:35.000",
-    "request_status": "Closed",
-    "responsible_agency": "Department of Sanitation",
-    "final_address": "4550 Louisa Dr",
-    "address_councildis": "D",
-    "status": "Assigned to Contractor",
-    "contractor": "IV Waste",
-    "contractor_action": "Completed",
-    "rowid": "1344909",
-    "final_x": "3690854.84323",
-    "final_y": "550740.237973",
-    "longitude": "-90.0378450350309",
-    "latitude": "30.008057116902112",
-    "geocoded_column": {
-      "latitude": "30.008057116902112",
-      "longitude": "-90.0378450350309"
-    }
-  },
-  {
     "service_request": "2026-1344910",
     "request_type": "Trash/Recycling",
     "request_reason": "Repair Trash Cart",
@@ -19511,6 +19487,30 @@
     "geocoded_column": {
       "latitude": "29.94440975720518",
       "longitude": "-90.09265273433488"
+    }
+  },
+  {
+    "service_request": "2026-1344909",
+    "request_type": "Trash/Recycling",
+    "request_reason": "Request a Large Item Pick Up",
+    "date_created": "2026-12-17T10:06:18.000",
+    "date_modified": "2026-12-18T13:39:38.000",
+    "case_close_date": "2026-12-18T07:39:35.000",
+    "request_status": "Closed",
+    "responsible_agency": "Department of Sanitation",
+    "final_address": "4550 Louisa Dr",
+    "address_councildis": "D",
+    "status": "Assigned to Contractor",
+    "contractor": "IV Waste",
+    "contractor_action": "Completed",
+    "rowid": "1344909",
+    "final_x": "3690854.84323",
+    "final_y": "550740.237973",
+    "longitude": "-90.0378450350309",
+    "latitude": "30.008057116902112",
+    "geocoded_column": {
+      "latitude": "30.008057116902112",
+      "longitude": "-90.0378450350309"
     }
   },
   {
