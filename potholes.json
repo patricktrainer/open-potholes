@@ -1,5 +1,68 @@
 [
   {
+    "service_request": "2026-1346502",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-26T18:59:54.000",
+    "date_modified": "2026-12-26T18:59:56.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "6500 Marconi Dr",
+    "address_councildis": "A",
+    "status": "Pending",
+    "rowid": "1346502",
+    "final_x": "3671628.17185",
+    "final_y": "550748.240405",
+    "longitude": "-90.09858780109079",
+    "latitude": "30.008662816564794",
+    "geocoded_column": {
+      "latitude": "30.008662816564794",
+      "longitude": "-90.09858780109079"
+    }
+  },
+  {
+    "service_request": "2026-1346493",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-26T17:07:06.000",
+    "date_modified": "2026-12-26T17:07:09.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "1448 Verna St",
+    "address_councildis": "A",
+    "status": "Pending",
+    "rowid": "1346493",
+    "final_x": "3675859.82229",
+    "final_y": "541255.74382",
+    "longitude": "-90.08554521761216",
+    "latitude": "29.98243571525824",
+    "geocoded_column": {
+      "latitude": "29.98243571525824",
+      "longitude": "-90.08554521761216"
+    }
+  },
+  {
+    "service_request": "2026-1346488",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-26T16:35:52.000",
+    "date_modified": "2026-12-26T16:35:54.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "3618 Coliseum St",
+    "address_councildis": "B",
+    "status": "Pending",
+    "rowid": "1346488",
+    "final_x": "3673672.0964",
+    "final_y": "520189.273336",
+    "longitude": "-90.09317529848981",
+    "latitude": "29.92457524034275",
+    "geocoded_column": {
+      "latitude": "29.92457524034275",
+      "longitude": "-90.09317529848981"
+    }
+  },
+  {
     "service_request": "2026-1346213",
     "request_type": "Roads and Streets",
     "request_reason": "Pothole",
@@ -18274,28 +18337,6 @@
     }
   },
   {
-    "service_request": "2026-1308000",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-08-09T12:48:35.000",
-    "date_modified": "2026-09-21T10:27:33.000",
-    "case_close_date": "2026-09-21T05:27:24.000",
-    "request_status": "Closed",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "6000 Magazine St",
-    "address_councildis": "A",
-    "status": "Resolved",
-    "rowid": "1308000",
-    "final_x": "3664635.45165",
-    "final_y": "519199.846135",
-    "longitude": "-90.12173407931249",
-    "latitude": "29.92212046427037",
-    "geocoded_column": {
-      "latitude": "29.92212046427037",
-      "longitude": "-90.12173407931249"
-    }
-  },
-  {
     "service_request": "2026-1307999",
     "request_type": "Roads and Streets",
     "request_reason": "Pothole",
@@ -18329,6 +18370,28 @@
     "address_councildis": "A",
     "status": "Duplicate Request",
     "rowid": "1307998",
+    "final_x": "3664635.45165",
+    "final_y": "519199.846135",
+    "longitude": "-90.12173407931249",
+    "latitude": "29.92212046427037",
+    "geocoded_column": {
+      "latitude": "29.92212046427037",
+      "longitude": "-90.12173407931249"
+    }
+  },
+  {
+    "service_request": "2026-1308000",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-08-09T12:48:35.000",
+    "date_modified": "2026-09-21T10:27:33.000",
+    "case_close_date": "2026-09-21T05:27:24.000",
+    "request_status": "Closed",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "6000 Magazine St",
+    "address_councildis": "A",
+    "status": "Resolved",
+    "rowid": "1308000",
     "final_x": "3664635.45165",
     "final_y": "519199.846135",
     "longitude": "-90.12173407931249",
@@ -21287,70 +21350,6 @@
     "geocoded_column": {
       "latitude": "29.95409619029288",
       "longitude": "-90.11657434708665"
-    }
-  },
-  {
-    "service_request": "2026-1300979",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-07-17T07:55:53.000",
-    "date_modified": "2026-07-21T09:01:46.000",
-    "request_status": "Pending",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "6237 Cambridge St",
-    "address_councildis": "C",
-    "status": "Pending",
-    "rowid": "1300979",
-    "final_x": "3707216.62238",
-    "final_y": "518346.88287",
-    "longitude": "-89.98735580155174",
-    "latitude": "29.91846840376967",
-    "geocoded_column": {
-      "latitude": "29.91846840376967",
-      "longitude": "-89.98735580155174"
-    }
-  },
-  {
-    "service_request": "2026-1300916",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-07-16T18:37:54.000",
-    "date_modified": "2026-07-20T12:42:05.000",
-    "case_close_date": "2026-07-20T07:42:04.000",
-    "request_status": "Closed",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "8920 Green St",
-    "address_councildis": "A",
-    "status": "Resolved",
-    "rowid": "1300916",
-    "final_x": "3660901.82816",
-    "final_y": "531654.022019",
-    "longitude": "-90.13310785339701",
-    "latitude": "29.95647353566115",
-    "geocoded_column": {
-      "latitude": "29.95647353566115",
-      "longitude": "-90.13310785339701"
-    }
-  },
-  {
-    "service_request": "2026-1300797",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-07-16T14:39:37.000",
-    "date_modified": "2026-07-20T12:59:59.000",
-    "request_status": "Pending",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "6033 Dover Pl",
-    "address_councildis": "C",
-    "status": "Inspected",
-    "rowid": "1300797",
-    "final_x": "3706338.24772",
-    "final_y": "519022.580343",
-    "longitude": "-89.9901033379621",
-    "latitude": "29.920354678929403",
-    "geocoded_column": {
-      "latitude": "29.920354678929403",
-      "longitude": "-89.9901033379621"
     }
   }
 ]
