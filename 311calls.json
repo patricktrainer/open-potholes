@@ -1708,7 +1708,7 @@
     }
   },
   {
-    "service_request": "2026-1347341",
+    "service_request": "2026-1347339",
     "request_type": "Roads and Streets",
     "request_reason": "Pothole",
     "date_created": "2026-12-29T15:20:59.000",
@@ -1718,7 +1718,7 @@
     "final_address": "650 Delacroix Rd",
     "address_councildis": "C",
     "status": "Pending",
-    "rowid": "1347341",
+    "rowid": "1347339",
     "final_x": "3723994.17619",
     "final_y": "513927.954738",
     "longitude": "-89.93456900123778",
@@ -1750,7 +1750,7 @@
     }
   },
   {
-    "service_request": "2026-1347339",
+    "service_request": "2026-1347341",
     "request_type": "Roads and Streets",
     "request_reason": "Pothole",
     "date_created": "2026-12-29T15:20:59.000",
@@ -1760,7 +1760,7 @@
     "final_address": "650 Delacroix Rd",
     "address_councildis": "C",
     "status": "Pending",
-    "rowid": "1347339",
+    "rowid": "1347341",
     "final_x": "3723994.17619",
     "final_y": "513927.954738",
     "longitude": "-89.93456900123778",
@@ -4401,6 +4401,27 @@
     }
   },
   {
+    "service_request": "2026-1347216",
+    "request_type": "Trash/Recycling",
+    "request_reason": "Repair Recycling Cart",
+    "date_created": "2026-12-29T12:17:16.000",
+    "date_modified": "2026-12-29T12:17:18.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Sanitation",
+    "final_address": "1427 Pressburg St",
+    "address_councildis": "D",
+    "status": "Pending",
+    "rowid": "1347216",
+    "final_x": "3677713.59285",
+    "final_y": "554062.339672",
+    "longitude": "-90.07924738733055",
+    "latitude": "30.017593684616987",
+    "geocoded_column": {
+      "latitude": "30.017593684616987",
+      "longitude": "-90.07924738733055"
+    }
+  },
+  {
     "service_request": "2026-1347217",
     "request_type": "Safety & Permits",
     "request_reason": "Licenses & Permits",
@@ -4420,27 +4441,6 @@
     "geocoded_column": {
       "latitude": "29.92692253563948",
       "longitude": "-90.07612449865596"
-    }
-  },
-  {
-    "service_request": "2026-1347216",
-    "request_type": "Trash/Recycling",
-    "request_reason": "Repair Recycling Cart",
-    "date_created": "2026-12-29T12:17:16.000",
-    "date_modified": "2026-12-29T12:17:18.000",
-    "request_status": "Pending",
-    "responsible_agency": "Department of Sanitation",
-    "final_address": "1427 Pressburg St",
-    "address_councildis": "D",
-    "status": "Pending",
-    "rowid": "1347216",
-    "final_x": "3677713.59285",
-    "final_y": "554062.339672",
-    "longitude": "-90.07924738733055",
-    "latitude": "30.017593684616987",
-    "geocoded_column": {
-      "latitude": "30.017593684616987",
-      "longitude": "-90.07924738733055"
     }
   },
   {
@@ -4771,28 +4771,6 @@
     }
   },
   {
-    "service_request": "2026-1347200",
-    "request_type": "Trash/Recycling",
-    "request_reason": "Request a Large Item Pick Up",
-    "date_created": "2026-12-29T11:47:23.000",
-    "date_modified": "2026-12-29T11:47:25.000",
-    "request_status": "Pending",
-    "responsible_agency": "Department of Sanitation",
-    "final_address": "2629 Jourdan Ave",
-    "address_councildis": "E",
-    "status": "Assigned to Contractor",
-    "contractor": "Waste Pro",
-    "rowid": "1347200",
-    "final_x": "3696721.4904",
-    "final_y": "540346.035467",
-    "longitude": "-90.01968708849819",
-    "latitude": "29.979293194253895",
-    "geocoded_column": {
-      "latitude": "29.979293194253895",
-      "longitude": "-90.01968708849819"
-    }
-  },
-  {
     "service_request": "2026-1347199",
     "request_type": "Trash/Recycling",
     "request_reason": "Request a Large Item Pick Up",
@@ -4807,6 +4785,28 @@
     "contractor": "Waste Pro",
     "contractor_action": "Duplicate",
     "rowid": "1347199",
+    "final_x": "3696721.4904",
+    "final_y": "540346.035467",
+    "longitude": "-90.01968708849819",
+    "latitude": "29.979293194253895",
+    "geocoded_column": {
+      "latitude": "29.979293194253895",
+      "longitude": "-90.01968708849819"
+    }
+  },
+  {
+    "service_request": "2026-1347200",
+    "request_type": "Trash/Recycling",
+    "request_reason": "Request a Large Item Pick Up",
+    "date_created": "2026-12-29T11:47:23.000",
+    "date_modified": "2026-12-29T11:47:25.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Sanitation",
+    "final_address": "2629 Jourdan Ave",
+    "address_councildis": "E",
+    "status": "Assigned to Contractor",
+    "contractor": "Waste Pro",
+    "rowid": "1347200",
     "final_x": "3696721.4904",
     "final_y": "540346.035467",
     "longitude": "-90.01968708849819",
@@ -4903,27 +4903,6 @@
     }
   },
   {
-    "service_request": "2026-1347193",
-    "request_type": "Healthy Homes",
-    "request_reason": "Healthy Homes",
-    "date_created": "2026-12-29T11:37:26.000",
-    "date_modified": "2026-12-29T11:37:27.000",
-    "request_status": "Pending",
-    "responsible_agency": "Department of Code Enforcement",
-    "final_address": "3651 Duplessis St",
-    "address_councildis": "D",
-    "status": "Pending",
-    "rowid": "1347193",
-    "final_x": "3678710.18843",
-    "final_y": "545618.31784",
-    "longitude": "-90.07639120420478",
-    "latitude": "29.994345611511587",
-    "geocoded_column": {
-      "latitude": "29.994345611511587",
-      "longitude": "-90.07639120420478"
-    }
-  },
-  {
     "service_request": "2026-1347194",
     "request_type": "Healthy Homes",
     "request_reason": "Healthy Homes",
@@ -4935,6 +4914,27 @@
     "address_councildis": "D",
     "status": "Pending",
     "rowid": "1347194",
+    "final_x": "3678710.18843",
+    "final_y": "545618.31784",
+    "longitude": "-90.07639120420478",
+    "latitude": "29.994345611511587",
+    "geocoded_column": {
+      "latitude": "29.994345611511587",
+      "longitude": "-90.07639120420478"
+    }
+  },
+  {
+    "service_request": "2026-1347193",
+    "request_type": "Healthy Homes",
+    "request_reason": "Healthy Homes",
+    "date_created": "2026-12-29T11:37:26.000",
+    "date_modified": "2026-12-29T11:37:27.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Code Enforcement",
+    "final_address": "3651 Duplessis St",
+    "address_councildis": "D",
+    "status": "Pending",
+    "rowid": "1347193",
     "final_x": "3678710.18843",
     "final_y": "545618.31784",
     "longitude": "-90.07639120420478",
@@ -17192,27 +17192,6 @@
     }
   },
   {
-    "service_request": "2026-1346633",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-12-28T01:14:29.000",
-    "date_modified": "2026-12-29T12:44:34.000",
-    "request_status": "Pending",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "1208 Brooklyn Ave",
-    "address_councildis": "C",
-    "status": "Pending",
-    "rowid": "1346633",
-    "final_x": "3686287.42204",
-    "final_y": "527021.093566",
-    "longitude": "-90.05311211852629",
-    "latitude": "29.942978997015814",
-    "geocoded_column": {
-      "latitude": "29.942978997015814",
-      "longitude": "-90.05311211852629"
-    }
-  },
-  {
     "service_request": "2026-1346632",
     "request_type": "Roads and Streets",
     "request_reason": "Pothole",
@@ -17231,6 +17210,27 @@
     "geocoded_column": {
       "latitude": "29.941884194401638",
       "longitude": "-90.07690448659757"
+    }
+  },
+  {
+    "service_request": "2026-1346633",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-28T01:14:29.000",
+    "date_modified": "2026-12-29T12:44:34.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "1208 Brooklyn Ave",
+    "address_councildis": "C",
+    "status": "Pending",
+    "rowid": "1346633",
+    "final_x": "3686287.42204",
+    "final_y": "527021.093566",
+    "longitude": "-90.05311211852629",
+    "latitude": "29.942978997015814",
+    "geocoded_column": {
+      "latitude": "29.942978997015814",
+      "longitude": "-90.05311211852629"
     }
   },
   {
