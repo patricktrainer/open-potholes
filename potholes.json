@@ -273,18 +273,17 @@
     }
   },
   {
-    "service_request": "2026-1347339",
+    "service_request": "2026-1347341",
     "request_type": "Roads and Streets",
     "request_reason": "Pothole",
     "date_created": "2026-12-29T15:20:59.000",
-    "date_modified": "2026-12-30T14:42:33.000",
-    "case_close_date": "2026-12-30T08:42:32.000",
-    "request_status": "Closed",
+    "date_modified": "2026-12-30T14:40:19.000",
+    "request_status": "Pending",
     "responsible_agency": "Department of Public Works",
     "final_address": "650 Delacroix Rd",
     "address_councildis": "C",
-    "status": "Duplicate Request",
-    "rowid": "1347339",
+    "status": "Pending",
+    "rowid": "1347341",
     "final_x": "3723994.17619",
     "final_y": "513927.954738",
     "longitude": "-89.93456900123778",
@@ -317,17 +316,18 @@
     }
   },
   {
-    "service_request": "2026-1347341",
+    "service_request": "2026-1347339",
     "request_type": "Roads and Streets",
     "request_reason": "Pothole",
     "date_created": "2026-12-29T15:20:59.000",
-    "date_modified": "2026-12-30T14:40:19.000",
-    "request_status": "Pending",
+    "date_modified": "2026-12-30T14:42:33.000",
+    "case_close_date": "2026-12-30T08:42:32.000",
+    "request_status": "Closed",
     "responsible_agency": "Department of Public Works",
     "final_address": "650 Delacroix Rd",
     "address_councildis": "C",
-    "status": "Pending",
-    "rowid": "1347341",
+    "status": "Duplicate Request",
+    "rowid": "1347339",
     "final_x": "3723994.17619",
     "final_y": "513927.954738",
     "longitude": "-89.93456900123778",
@@ -659,27 +659,6 @@
     }
   },
   {
-    "service_request": "2026-1346633",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-12-28T01:14:29.000",
-    "date_modified": "2026-12-29T12:44:34.000",
-    "request_status": "Pending",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "1208 Brooklyn Ave",
-    "address_councildis": "C",
-    "status": "Pending",
-    "rowid": "1346633",
-    "final_x": "3686287.42204",
-    "final_y": "527021.093566",
-    "longitude": "-90.05311211852629",
-    "latitude": "29.942978997015814",
-    "geocoded_column": {
-      "latitude": "29.942978997015814",
-      "longitude": "-90.05311211852629"
-    }
-  },
-  {
     "service_request": "2026-1346632",
     "request_type": "Roads and Streets",
     "request_reason": "Pothole",
@@ -698,6 +677,27 @@
     "geocoded_column": {
       "latitude": "29.941884194401638",
       "longitude": "-90.07690448659757"
+    }
+  },
+  {
+    "service_request": "2026-1346633",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-28T01:14:29.000",
+    "date_modified": "2026-12-29T12:44:34.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "1208 Brooklyn Ave",
+    "address_councildis": "C",
+    "status": "Pending",
+    "rowid": "1346633",
+    "final_x": "3686287.42204",
+    "final_y": "527021.093566",
+    "longitude": "-90.05311211852629",
+    "latitude": "29.942978997015814",
+    "geocoded_column": {
+      "latitude": "29.942978997015814",
+      "longitude": "-90.05311211852629"
     }
   },
   {
@@ -19088,6 +19088,28 @@
     }
   },
   {
+    "service_request": "2026-1308000",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-08-09T12:48:35.000",
+    "date_modified": "2026-09-21T10:27:33.000",
+    "case_close_date": "2026-09-21T05:27:24.000",
+    "request_status": "Closed",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "6000 Magazine St",
+    "address_councildis": "A",
+    "status": "Resolved",
+    "rowid": "1308000",
+    "final_x": "3664635.45165",
+    "final_y": "519199.846135",
+    "longitude": "-90.12173407931249",
+    "latitude": "29.92212046427037",
+    "geocoded_column": {
+      "latitude": "29.92212046427037",
+      "longitude": "-90.12173407931249"
+    }
+  },
+  {
     "service_request": "2026-1307999",
     "request_type": "Roads and Streets",
     "request_reason": "Pothole",
@@ -19121,28 +19143,6 @@
     "address_councildis": "A",
     "status": "Duplicate Request",
     "rowid": "1307998",
-    "final_x": "3664635.45165",
-    "final_y": "519199.846135",
-    "longitude": "-90.12173407931249",
-    "latitude": "29.92212046427037",
-    "geocoded_column": {
-      "latitude": "29.92212046427037",
-      "longitude": "-90.12173407931249"
-    }
-  },
-  {
-    "service_request": "2026-1308000",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-08-09T12:48:35.000",
-    "date_modified": "2026-09-21T10:27:33.000",
-    "case_close_date": "2026-09-21T05:27:24.000",
-    "request_status": "Closed",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "6000 Magazine St",
-    "address_councildis": "A",
-    "status": "Resolved",
-    "rowid": "1308000",
     "final_x": "3664635.45165",
     "final_y": "519199.846135",
     "longitude": "-90.12173407931249",
