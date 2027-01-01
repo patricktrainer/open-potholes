@@ -1,5 +1,131 @@
 [
   {
+    "service_request": "2026-1347830",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-31T21:31:33.000",
+    "date_modified": "2026-12-31T21:31:35.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "2017 S Carrollton Ave",
+    "address_councildis": "A",
+    "status": "Pending",
+    "rowid": "1347830",
+    "final_x": "3664046.80346",
+    "final_y": "530411.398594",
+    "longitude": "-90.12321845088104",
+    "latitude": "29.95296576893656",
+    "geocoded_column": {
+      "latitude": "29.95296576893656",
+      "longitude": "-90.12321845088104"
+    }
+  },
+  {
+    "service_request": "2026-1347805",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-31T13:38:04.000",
+    "date_modified": "2026-12-31T13:38:06.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "2225 Dante St",
+    "address_councildis": "A",
+    "status": "Pending",
+    "rowid": "1347805",
+    "final_x": "3663964.52627",
+    "final_y": "531593.754371",
+    "longitude": "-90.12343882655817",
+    "latitude": "29.956219252782013",
+    "geocoded_column": {
+      "latitude": "29.956219252782013",
+      "longitude": "-90.12343882655817"
+    }
+  },
+  {
+    "service_request": "2026-1347786",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-31T11:25:18.000",
+    "date_modified": "2026-12-31T11:25:22.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "2017 S Carrollton Ave",
+    "address_councildis": "A",
+    "status": "Pending",
+    "rowid": "1347786",
+    "final_x": "3664046.80346",
+    "final_y": "530411.398594",
+    "longitude": "-90.12321845088104",
+    "latitude": "29.95296576893656",
+    "geocoded_column": {
+      "latitude": "29.95296576893656",
+      "longitude": "-90.12321845088104"
+    }
+  },
+  {
+    "service_request": "2026-1347783",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-31T11:02:12.000",
+    "date_modified": "2026-12-31T11:02:14.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "SPRUCE ST & S CARROLLTON AVE",
+    "address_councildis": "A",
+    "status": "Pending",
+    "rowid": "1347783",
+    "final_x": "3663945.1",
+    "final_y": "530369.18",
+    "longitude": "-90.12354099457916",
+    "latitude": "29.952852634452288",
+    "geocoded_column": {
+      "latitude": "29.952852634452288",
+      "longitude": "-90.12354099457916"
+    }
+  },
+  {
+    "service_request": "2026-1347780",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-31T10:40:08.000",
+    "date_modified": "2026-12-31T10:40:11.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "2017 S Carrollton Ave",
+    "address_councildis": "A",
+    "status": "Pending",
+    "rowid": "1347780",
+    "final_x": "3664046.80346",
+    "final_y": "530411.398594",
+    "longitude": "-90.12321845088104",
+    "latitude": "29.95296576893656",
+    "geocoded_column": {
+      "latitude": "29.95296576893656",
+      "longitude": "-90.12321845088104"
+    }
+  },
+  {
+    "service_request": "2026-1347757",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-31T08:30:38.000",
+    "date_modified": "2026-12-31T08:30:40.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "4136 Toulouse St",
+    "address_councildis": "A",
+    "status": "Pending",
+    "rowid": "1347757",
+    "final_x": "3672001.42132",
+    "final_y": "539864.375114",
+    "longitude": "-90.09777936181075",
+    "latitude": "29.97872489370056",
+    "geocoded_column": {
+      "latitude": "29.97872489370056",
+      "longitude": "-90.09777936181075"
+    }
+  },
+  {
     "service_request": "2026-1347733",
     "request_type": "Roads and Streets",
     "request_reason": "Pothole",
@@ -273,17 +399,18 @@
     }
   },
   {
-    "service_request": "2026-1347341",
+    "service_request": "2026-1347339",
     "request_type": "Roads and Streets",
     "request_reason": "Pothole",
     "date_created": "2026-12-29T15:20:59.000",
-    "date_modified": "2026-12-30T14:40:19.000",
-    "request_status": "Pending",
+    "date_modified": "2026-12-30T14:42:33.000",
+    "case_close_date": "2026-12-30T08:42:32.000",
+    "request_status": "Closed",
     "responsible_agency": "Department of Public Works",
     "final_address": "650 Delacroix Rd",
     "address_councildis": "C",
-    "status": "Pending",
-    "rowid": "1347341",
+    "status": "Duplicate Request",
+    "rowid": "1347339",
     "final_x": "3723994.17619",
     "final_y": "513927.954738",
     "longitude": "-89.93456900123778",
@@ -316,18 +443,17 @@
     }
   },
   {
-    "service_request": "2026-1347339",
+    "service_request": "2026-1347341",
     "request_type": "Roads and Streets",
     "request_reason": "Pothole",
     "date_created": "2026-12-29T15:20:59.000",
-    "date_modified": "2026-12-30T14:42:33.000",
-    "case_close_date": "2026-12-30T08:42:32.000",
-    "request_status": "Closed",
+    "date_modified": "2026-12-30T14:40:19.000",
+    "request_status": "Pending",
     "responsible_agency": "Department of Public Works",
     "final_address": "650 Delacroix Rd",
     "address_councildis": "C",
-    "status": "Duplicate Request",
-    "rowid": "1347339",
+    "status": "Pending",
+    "rowid": "1347341",
     "final_x": "3723994.17619",
     "final_y": "513927.954738",
     "longitude": "-89.93456900123778",
@@ -659,27 +785,6 @@
     }
   },
   {
-    "service_request": "2026-1346632",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-12-28T01:14:29.000",
-    "date_modified": "2026-12-29T12:45:58.000",
-    "request_status": "Pending",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "BARONNE ST & ERATO ST",
-    "address_councildis": "B",
-    "status": "Pending",
-    "rowid": "1346632",
-    "final_x": "3678756.9",
-    "final_y": "526539.58",
-    "longitude": "-90.07690448659757",
-    "latitude": "29.941884194401638",
-    "geocoded_column": {
-      "latitude": "29.941884194401638",
-      "longitude": "-90.07690448659757"
-    }
-  },
-  {
     "service_request": "2026-1346633",
     "request_type": "Roads and Streets",
     "request_reason": "Pothole",
@@ -698,6 +803,27 @@
     "geocoded_column": {
       "latitude": "29.942978997015814",
       "longitude": "-90.05311211852629"
+    }
+  },
+  {
+    "service_request": "2026-1346632",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-12-28T01:14:29.000",
+    "date_modified": "2026-12-29T12:45:58.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "BARONNE ST & ERATO ST",
+    "address_councildis": "B",
+    "status": "Pending",
+    "rowid": "1346632",
+    "final_x": "3678756.9",
+    "final_y": "526539.58",
+    "longitude": "-90.07690448659757",
+    "latitude": "29.941884194401638",
+    "geocoded_column": {
+      "latitude": "29.941884194401638",
+      "longitude": "-90.07690448659757"
     }
   },
   {
@@ -19088,28 +19214,6 @@
     }
   },
   {
-    "service_request": "2026-1308000",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-08-09T12:48:35.000",
-    "date_modified": "2026-09-21T10:27:33.000",
-    "case_close_date": "2026-09-21T05:27:24.000",
-    "request_status": "Closed",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "6000 Magazine St",
-    "address_councildis": "A",
-    "status": "Resolved",
-    "rowid": "1308000",
-    "final_x": "3664635.45165",
-    "final_y": "519199.846135",
-    "longitude": "-90.12173407931249",
-    "latitude": "29.92212046427037",
-    "geocoded_column": {
-      "latitude": "29.92212046427037",
-      "longitude": "-90.12173407931249"
-    }
-  },
-  {
     "service_request": "2026-1307999",
     "request_type": "Roads and Streets",
     "request_reason": "Pothole",
@@ -19143,6 +19247,28 @@
     "address_councildis": "A",
     "status": "Duplicate Request",
     "rowid": "1307998",
+    "final_x": "3664635.45165",
+    "final_y": "519199.846135",
+    "longitude": "-90.12173407931249",
+    "latitude": "29.92212046427037",
+    "geocoded_column": {
+      "latitude": "29.92212046427037",
+      "longitude": "-90.12173407931249"
+    }
+  },
+  {
+    "service_request": "2026-1308000",
+    "request_type": "Roads and Streets",
+    "request_reason": "Pothole",
+    "date_created": "2026-08-09T12:48:35.000",
+    "date_modified": "2026-09-21T10:27:33.000",
+    "case_close_date": "2026-09-21T05:27:24.000",
+    "request_status": "Closed",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "6000 Magazine St",
+    "address_councildis": "A",
+    "status": "Resolved",
+    "rowid": "1308000",
     "final_x": "3664635.45165",
     "final_y": "519199.846135",
     "longitude": "-90.12173407931249",
@@ -21218,136 +21344,6 @@
     "geocoded_column": {
       "latitude": "30.040732157998793",
       "longitude": "-89.98575754486895"
-    }
-  },
-  {
-    "service_request": "2026-1303291",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-07-24T10:25:16.000",
-    "date_modified": "2026-07-27T06:36:58.000",
-    "request_status": "Pending",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "5217 Arts St",
-    "address_councildis": "D",
-    "status": "Pending",
-    "rowid": "1303291",
-    "final_x": "3685806.92022",
-    "final_y": "552343.088214",
-    "longitude": "-90.05373637555441",
-    "latitude": "30.012620331097157",
-    "geocoded_column": {
-      "latitude": "30.012620331097157",
-      "longitude": "-90.05373637555441"
-    }
-  },
-  {
-    "service_request": "2026-1303167",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-07-23T17:48:35.000",
-    "date_modified": "2026-07-24T07:11:07.000",
-    "request_status": "Pending",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "6554 Argonne Blvd",
-    "address_councildis": "A",
-    "status": "Pending",
-    "rowid": "1303167",
-    "final_x": "3670451.92199",
-    "final_y": "551062.737813",
-    "longitude": "-90.10229328935851",
-    "latitude": "30.009562373503346",
-    "geocoded_column": {
-      "latitude": "30.009562373503346",
-      "longitude": "-90.10229328935851"
-    }
-  },
-  {
-    "service_request": "2026-1303123",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-07-23T15:39:07.000",
-    "date_modified": "2026-08-18T11:23:37.000",
-    "case_close_date": "2026-08-18T06:23:36.000",
-    "request_status": "Closed",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "2214 Joliet St",
-    "address_councildis": "A",
-    "status": "Referred to External Agency",
-    "rowid": "1303123",
-    "final_x": "3663347.90803",
-    "final_y": "532077.465219",
-    "longitude": "-90.1253698061096",
-    "latitude": "29.95756718886248",
-    "geocoded_column": {
-      "latitude": "29.95756718886248",
-      "longitude": "-90.1253698061096"
-    }
-  },
-  {
-    "service_request": "2026-1302980",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-07-23T11:20:37.000",
-    "date_modified": "2026-07-29T10:26:47.000",
-    "case_close_date": "2026-07-29T05:26:46.000",
-    "request_status": "Closed",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "1901 Tennessee St",
-    "address_councildis": "E",
-    "status": "Referred to External Agency",
-    "rowid": "1302980",
-    "final_x": "3696573.26883",
-    "final_y": "537359.404296",
-    "longitude": "-90.0202633242413",
-    "latitude": "29.971085704275403",
-    "geocoded_column": {
-      "latitude": "29.971085704275403",
-      "longitude": "-90.0202633242413"
-    }
-  },
-  {
-    "service_request": "2026-1302884",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-07-23T08:59:22.000",
-    "date_modified": "2026-08-26T14:51:42.000",
-    "case_close_date": "2026-08-26T09:51:40.000",
-    "request_status": "Closed",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "7500 BLK Saint Charles Ave",
-    "address_councildis": "A",
-    "status": "Resolved",
-    "rowid": "1302884",
-    "final_x": "3661994.94271",
-    "final_y": "525488.750976",
-    "longitude": "-90.1298606108718",
-    "latitude": "29.93948948619691",
-    "geocoded_column": {
-      "latitude": "29.93948948619691",
-      "longitude": "-90.1298606108718"
-    }
-  },
-  {
-    "service_request": "2026-1302799",
-    "request_type": "Roads and Streets",
-    "request_reason": "Pothole",
-    "date_created": "2026-07-22T17:49:13.000",
-    "date_modified": "2026-07-23T10:32:22.000",
-    "case_close_date": "2026-07-23T05:32:21.000",
-    "request_status": "Closed",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "6500 Argonne Blvd",
-    "address_councildis": "A",
-    "status": "Referred to External Agency",
-    "rowid": "1302799",
-    "final_x": "3670406.68858",
-    "final_y": "550615.8189",
-    "longitude": "-90.10245136566652",
-    "latitude": "30.008334839791914",
-    "geocoded_column": {
-      "latitude": "30.008334839791914",
-      "longitude": "-90.10245136566652"
     }
   }
 ]
