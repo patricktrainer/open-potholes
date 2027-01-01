@@ -10941,6 +10941,27 @@
     }
   },
   {
+    "service_request": "2026-1347327",
+    "request_type": "Abandoned Vehicles",
+    "request_reason": "Abandoned/Junk Vehicles",
+    "date_created": "2026-12-29T15:07:53.000",
+    "date_modified": "2026-12-30T11:02:39.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Public Works",
+    "final_address": "7573 Avon Park Blvd",
+    "address_councildis": "E",
+    "status": "Inspected",
+    "rowid": "1347327",
+    "final_x": "3719867.23148",
+    "final_y": "572538.368169",
+    "longitude": "-89.94535307288966",
+    "latitude": "30.06705927796834",
+    "geocoded_column": {
+      "latitude": "30.06705927796834",
+      "longitude": "-89.94535307288966"
+    }
+  },
+  {
     "service_request": "2026-1347328",
     "request_type": "Trash/Recycling",
     "request_reason": "Request a Large Item Pick Up",
@@ -10960,27 +10981,6 @@
     "geocoded_column": {
       "latitude": "30.00222932538654",
       "longitude": "-90.11710669050954"
-    }
-  },
-  {
-    "service_request": "2026-1347327",
-    "request_type": "Abandoned Vehicles",
-    "request_reason": "Abandoned/Junk Vehicles",
-    "date_created": "2026-12-29T15:07:53.000",
-    "date_modified": "2026-12-30T11:02:39.000",
-    "request_status": "Pending",
-    "responsible_agency": "Department of Public Works",
-    "final_address": "7573 Avon Park Blvd",
-    "address_councildis": "E",
-    "status": "Inspected",
-    "rowid": "1347327",
-    "final_x": "3719867.23148",
-    "final_y": "572538.368169",
-    "longitude": "-89.94535307288966",
-    "latitude": "30.06705927796834",
-    "geocoded_column": {
-      "latitude": "30.06705927796834",
-      "longitude": "-89.94535307288966"
     }
   },
   {
@@ -13424,27 +13424,6 @@
     }
   },
   {
-    "service_request": "2026-1347216",
-    "request_type": "Trash/Recycling",
-    "request_reason": "Repair Recycling Cart",
-    "date_created": "2026-12-29T12:17:16.000",
-    "date_modified": "2026-12-29T12:17:18.000",
-    "request_status": "Pending",
-    "responsible_agency": "Department of Sanitation",
-    "final_address": "1427 Pressburg St",
-    "address_councildis": "D",
-    "status": "Pending",
-    "rowid": "1347216",
-    "final_x": "3677713.59285",
-    "final_y": "554062.339672",
-    "longitude": "-90.07924738733055",
-    "latitude": "30.017593684616987",
-    "geocoded_column": {
-      "latitude": "30.017593684616987",
-      "longitude": "-90.07924738733055"
-    }
-  },
-  {
     "service_request": "2026-1347217",
     "request_type": "Safety & Permits",
     "request_reason": "Licenses & Permits",
@@ -13464,6 +13443,27 @@
     "geocoded_column": {
       "latitude": "29.92692253563948",
       "longitude": "-90.07612449865596"
+    }
+  },
+  {
+    "service_request": "2026-1347216",
+    "request_type": "Trash/Recycling",
+    "request_reason": "Repair Recycling Cart",
+    "date_created": "2026-12-29T12:17:16.000",
+    "date_modified": "2026-12-29T12:17:18.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Sanitation",
+    "final_address": "1427 Pressburg St",
+    "address_councildis": "D",
+    "status": "Pending",
+    "rowid": "1347216",
+    "final_x": "3677713.59285",
+    "final_y": "554062.339672",
+    "longitude": "-90.07924738733055",
+    "latitude": "30.017593684616987",
+    "geocoded_column": {
+      "latitude": "30.017593684616987",
+      "longitude": "-90.07924738733055"
     }
   },
   {
@@ -13938,27 +13938,6 @@
     }
   },
   {
-    "service_request": "2026-1347194",
-    "request_type": "Healthy Homes",
-    "request_reason": "Healthy Homes",
-    "date_created": "2026-12-29T11:37:26.000",
-    "date_modified": "2026-12-29T11:37:29.000",
-    "request_status": "Pending",
-    "responsible_agency": "Department of Code Enforcement",
-    "final_address": "3651 Duplessis St",
-    "address_councildis": "D",
-    "status": "Pending",
-    "rowid": "1347194",
-    "final_x": "3678710.18843",
-    "final_y": "545618.31784",
-    "longitude": "-90.07639120420478",
-    "latitude": "29.994345611511587",
-    "geocoded_column": {
-      "latitude": "29.994345611511587",
-      "longitude": "-90.07639120420478"
-    }
-  },
-  {
     "service_request": "2026-1347193",
     "request_type": "Healthy Homes",
     "request_reason": "Healthy Homes",
@@ -13970,6 +13949,27 @@
     "address_councildis": "D",
     "status": "Pending",
     "rowid": "1347193",
+    "final_x": "3678710.18843",
+    "final_y": "545618.31784",
+    "longitude": "-90.07639120420478",
+    "latitude": "29.994345611511587",
+    "geocoded_column": {
+      "latitude": "29.994345611511587",
+      "longitude": "-90.07639120420478"
+    }
+  },
+  {
+    "service_request": "2026-1347194",
+    "request_type": "Healthy Homes",
+    "request_reason": "Healthy Homes",
+    "date_created": "2026-12-29T11:37:26.000",
+    "date_modified": "2026-12-29T11:37:29.000",
+    "request_status": "Pending",
+    "responsible_agency": "Department of Code Enforcement",
+    "final_address": "3651 Duplessis St",
+    "address_councildis": "D",
+    "status": "Pending",
+    "rowid": "1347194",
     "final_x": "3678710.18843",
     "final_y": "545618.31784",
     "longitude": "-90.07639120420478",
